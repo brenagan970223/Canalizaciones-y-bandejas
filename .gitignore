@@ -1,0 +1,18 @@
+# Dependencias
+node_modules/
+app/node_modules/
+
+# Build
+app/dist/
+
+# Repo clonado — no incluir
+markitdown/
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.log
+
+# Entorno local
+.env
+.env.local
